@@ -7,3 +7,4 @@ int main()
     std::cout << "Hello World!\n";
 }
 
+// завдання 2 (new branch)
